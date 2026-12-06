@@ -1,115 +1,109 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080808,45:1A1A1A,75:8B0000,100:DC2626&text=SANJAY%20SURIYA%20E&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20AI%20%7C%20APPLICATION%20DEVELOPMENT&descSize=13&descAlignY=58&animation=fadeIn" alt="Sanjay Suriya E profile banner">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080808,45:1A1A1A,75:8B0000,100:DC2626&text=SANJAY%20SURIYA%20E&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20ENGINEER%20%7C%20AI%20%7C%20APP%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" alt="Sanjay Suriya E profile banner">
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=E5E5E5&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+Artificial+Intelligence;Developing+Useful+Applications;Learning.+Building.+Improving." alt="Animated introduction">
   <br><br>
   <a href="https://github.com/sanjaysuriya23"><img src="https://img.shields.io/github/followers/sanjaysuriya23?style=for-the-badge&logo=github&label=FOLLOWERS&color=B91C1C&labelColor=111111" alt="GitHub followers"></a>
   <a href="https://github.com/sanjaysuriya23?tab=repositories"><img src="https://img.shields.io/github/stars/sanjaysuriya23?style=for-the-badge&logo=github&label=STARS&color=B91C1C&labelColor=111111" alt="GitHub stars"></a>
-</div>ABOUT ME
+</div><div align="center">ABOUT ME
+<sub>PROFILE / FOCUS / DIRECTION</sub>
+
 <table>
   <tr>
-    <td width="70%" valign="top">Sanjay Suriya E — Computer Science and Engineering undergraduate at Paavai Engineering College.
+    <td width="68%" valign="middle" bgcolor="#111111">SANJAY SURIYA E
+<img src="https://img.shields.io/badge/COMPUTER%20SCIENCE%20UNDERGRADUATE-B91C1C?style=flat-square&labelColor=111111" alt="Computer Science Undergraduate">  
+<img src="https://img.shields.io/badge/AI%20ENTHUSIAST-B91C1C?style=flat-square&labelColor=111111" alt="AI Enthusiast">  
+<img src="https://img.shields.io/badge/APP%20DEVELOPER-B91C1C?style=flat-square&labelColor=111111" alt="App Developer">
 
-I am interested in Artificial Intelligence, application development and software engineering. I enjoy learning new technologies and turning ideas into practical projects.
 
-Education
-- Degree: B.E. Computer Science and Engineering
-- College: Paavai Engineering College
-- Academic year: 2025–2029
-- Location: Salem, Tamil Nadu, India
-Current focus
-- Developing ONE7 AI
-- Exploring AI models and application development
-- Strengthening programming and problem-solving skills
-Career goal: AI Engineer
-</td>
-<td width="30%" align="center" valign="middle">
-  <img src="https://github.com/sanjaysuriya23.png" width="155" alt="Sanjay Suriya GitHub avatar">
+
+I am a Computer Science undergraduate interested in
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-B91C1C?style=flat-square&labelColor=111111" alt="Artificial Intelligence">
+software engineering
+and
+application development.
+I enjoy exploring
+emerging technologies,
+building
+practical applications
+and turning ideas into
+useful digital experiences.
+
+<img src="https://img.shields.io/badge/CURRENT%20FOCUS-B91C1C?style=for-the-badge&labelColor=111111" alt="Current Focus">
+
+
+<img src="https://img.shields.io/badge/01-B91C1C?style=flat-square&labelColor=111111" alt="01">   Developing ONE7 AI and exploring
+AI-powered applications.
+
+
+
+<img src="https://img.shields.io/badge/02-B91C1C?style=flat-square&labelColor=111111" alt="02">   Strengthening
+programming,
+problem-solving
+and software development skills.
+
+
+
+<img src="https://img.shields.io/badge/03-B91C1C?style=flat-square&labelColor=111111" alt="03">   Learning
+modern tools,
+frameworks
+and
+AI technologies.
+
+<img src="https://img.shields.io/badge/CAREER%20GOAL-B91C1C?style=for-the-badge&labelColor=111111" alt="Career Goal">
+
+
+<img src="https://img.shields.io/badge/ASPIRING%20AI%20ENGINEER-B91C1C?style=for-the-badge&labelColor=080808" alt="Aspiring AI Engineer"></td>
+<td width="32%" align="center" valign="middle" bgcolor="#0B0B0B">
+  <img src="https://github.com/sanjaysuriya23.png" width="150" alt="Sanjay Suriya GitHub avatar">
   <br><br>
   <strong>SANJAY SURIYA E</strong>
   <br>
-  <sub>Computer Science Undergraduate</sub>
+  <sub>SALEM, TAMIL NADU, INDIA</sub>
+  <br><br>
+  <img src="https://img.shields.io/badge/B.E.-COMPUTER%20SCIENCE-FFFFFF?style=flat-square&labelColor=181818" alt="B.E. Computer Science">
+  <br>
+  <img src="https://img.shields.io/badge/2025--2029-UNDERGRADUATE-B91C1C?style=flat-square&labelColor=181818" alt="Academic year 2025 to 2029">
 </td>
 
   </tr>
-</table>TECHNOLOGY STACK
-<div align="center">01 · PROGRAMMING LANGUAGES
-
-
-
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" height="52" alt="Python">
-    
-<img src="https://skillicons.dev/icons?i=c&theme=dark" height="52" alt="C">
-    
-<img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="52" alt="C++">
-    
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="52" alt="Java">
-
-
-
-
-02 · FRONTEND DEVELOPMENT
-
-
-
-
-<img src="https://skillicons.dev/icons?i=html&theme=dark" height="52" alt="HTML">
-    
-<img src="https://skillicons.dev/icons?i=css&theme=dark" height="52" alt="CSS">
-    
-<img src="https://skillicons.dev/icons?i=js&theme=dark" height="52" alt="JavaScript">
-    
-<img src="https://skillicons.dev/icons?i=ts&theme=dark" height="52" alt="TypeScript">
-    
-<img src="https://skillicons.dev/icons?i=react&theme=dark" height="52" alt="React">
-    
-<img src="https://skillicons.dev/icons?i=vite&theme=dark" height="52" alt="Vite">
-
-
-
-
-03 · BACKEND DEVELOPMENT
-
-
-
-
-<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="52" alt="Node.js">
-    
-<img src="https://skillicons.dev/icons?i=express&theme=dark" height="52" alt="Express">
-
-
-
-
-04 · DATABASES AND SERVICES
-
-
-
-
-<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="52" alt="MongoDB">
-    
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="52" alt="MySQL">
-    
-<img src="https://skillicons.dev/icons?i=firebase&theme=dark" height="52" alt="Firebase">
-
-
-
-
-05 · TOOLS AND PLATFORMS
-
-
-
-
-<img src="https://skillicons.dev/icons?i=git&theme=dark" height="52" alt="Git">
-    
-<img src="https://skillicons.dev/icons?i=github&theme=dark" height="52" alt="GitHub">
-    
-<img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="52" alt="Visual Studio Code">
-    
-<img src="https://skillicons.dev/icons?i=figma&theme=dark" height="52" alt="Figma">
-    
-<img src="https://skillicons.dev/icons?i=linux&theme=dark" height="52" alt="Linux">
-</div>FEATURED PROJECT
+</table>
+<table>
+  <tr>
+    <td align="center" bgcolor="#171717" width="33%">
+      <strong>01 / EXPLORE</strong>
+      <br>
+      <sub>Discover technologies and ideas</sub>
+    </td>
+    <td align="center" bgcolor="#240D0D" width="33%">
+      <strong>02 / BUILD</strong>
+      <br>
+      <sub>Turn concepts into applications</sub>
+    </td>
+    <td align="center" bgcolor="#171717" width="33%">
+      <strong>03 / EVOLVE</strong>
+      <br>
+      <sub>Learn, refine and improve</sub>
+    </td>
+  </tr>
+</table></div>
+---TECHNOLOGY STACK
+<h3 align="center">01 · PROGRAMMING LANGUAGES</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" height="52" alt="Python, C, C++ and Java">
+</p><h3 align="center">02 · FRONTEND DEVELOPMENT</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite&theme=dark" height="52" alt="HTML, CSS, JavaScript, TypeScript, React and Vite">
+</p><h3 align="center">03 · BACKEND DEVELOPMENT</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="52" alt="Node.js and Express">
+</p><h3 align="center">04 · DATABASES AND SERVICES</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" height="52" alt="MongoDB, MySQL and Firebase">
+</p><h3 align="center">05 · TOOLS AND PLATFORMS</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark" height="52" alt="Git, GitHub, Visual Studio Code, Figma and Linux">
+</p>FEATURED PROJECT
 <div align="center">ONE7 AI
 An AI-powered application focused on intelligent conversations, multiple AI model support and a modern user experience.
 <img src="https://img.shields.io/badge/REACT-111111?style=flat-square&logo=react&logoColor=FFFFFF" alt="React">
